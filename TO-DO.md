@@ -1,0 +1,3 @@
+- [ ] Make a setup script which exports this as a path.
+- [ ] Dynamically change font size when the resolution s high.
+- [ ] Write custom decoders for png and jpeg.
